@@ -1,8 +1,11 @@
 # Lab 02 – Understanding Learning Through Mathematical Models
 
-**Course:** 26CS738 – Deep Learning  
-**Laboratory:** Week 2  
+**Course:** 26CS738 – Deep Learning
+
+**Laboratory:** Week 2
+
 **Student Name:** Mahalingam S
+
 **University Roll Number:** CB.SC.P2CSE26016
 
 ## Overview
